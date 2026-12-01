@@ -1,16 +1,16 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-01 13:59:52 EST",
+  "timestamp": "2026-12-01 14:01:03 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-01 13:59",
+  "_pushed_at": "2026-12-01 14:01",
   "carrier_count": 2340,
   "sorter": {
-    "running": true,
-    "speed": 2396,
+    "running": false,
+    "speed": 0,
     "active_faults": [],
-    "in_dtw": false
+    "in_dtw": true
   },
   "carriers": {
     "faulted": 0,
@@ -47,27 +47,27 @@
   "ppu": [
     {
       "index": 1,
-      "state": "RUNNING"
+      "state": "STOPPED"
     },
     {
       "index": 2,
-      "state": "RUNNING"
+      "state": "ERROR"
     },
     {
       "index": 3,
-      "state": "RUNNING"
+      "state": "STOPPED"
     },
     {
       "index": 4,
-      "state": "RUNNING"
+      "state": "WARNING"
     },
     {
       "index": 5,
-      "state": "RUNNING"
+      "state": "ERROR"
     },
     {
       "index": 6,
-      "state": "RUNNING"
+      "state": "ERROR"
     }
   ],
   "wpt": [
@@ -157,19 +157,19 @@
     "units": [
       {
         "index": 1,
-        "connection_faulted": false
+        "connection_faulted": true
       },
       {
         "index": 2,
-        "connection_faulted": false
+        "connection_faulted": true
       },
       {
         "index": 3,
-        "connection_faulted": false
+        "connection_faulted": true
       },
       {
         "index": 4,
-        "connection_faulted": false
+        "connection_faulted": true
       }
     ]
   },
@@ -184,7 +184,7 @@
       "total": 16,
       "faulted": 0
     },
-    "ppu_connections": 6,
+    "ppu_connections": 0,
     "ppu_total": 6
   },
   "lsm_zones": [
@@ -405,12 +405,17 @@
   },
   "wpt_fault_start": {},
   "crb_fault_counts": {
-    "1": 461,
-    "2": 451,
-    "3": 455,
-    "4": 458
+    "1": 462,
+    "2": 452,
+    "3": 456,
+    "4": 459
   },
-  "crb_fault_start": {},
+  "crb_fault_start": {
+    "1": "2026-12-01T19:00:55.678272+00:00",
+    "2": "2026-12-01T19:00:55.678272+00:00",
+    "3": "2026-12-01T19:00:55.678272+00:00",
+    "4": "2026-12-01T19:00:55.678272+00:00"
+  },
   "strays": [],
   "chutes": {
     "locked_out": 4,
@@ -418,18 +423,18 @@
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 26661491,
+    "sorted": 26661537,
     "recirculated": 52332,
     "recirc_pct": 0.2
   },
   "weekly": {
     "scan_defect_pct": 0.0,
     "recirc_pct": 0.2,
-    "oee_good_divert": 1687099,
+    "oee_good_divert": 1687107,
     "oee_failed_divert": 1490929,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1861642,
+    "oee_lane_full": 1861644,
     "oee_max_recirc": 24,
     "oee_no_read": 203400,
     "lane_full_pct": 50.2,
@@ -441,11 +446,11 @@
     "inducted": 948092,
     "diverted": 947210,
     "mhe_breakdown": {
-      "ItemScanned": 4074784,
-      "LaneFull": 1324823,
-      "CodeUsed": 1315861,
-      "Ok": 1314321,
-      "TrayspacingHorizontal": 208515,
+      "ItemScanned": 4074519,
+      "LaneFull": 1324656,
+      "CodeUsed": 1315846,
+      "Ok": 1314308,
+      "TrayspacingHorizontal": 208479,
       "LaneBlocked": 63323,
       "LaneDisabled": 30005,
       "MaxRecirculation": 28585,
@@ -457,8 +462,8 @@
       {
         "date": "2026-11-24",
         "ftd": 38,
-        "good": 83957,
-        "lane_full": 114188,
+        "good": 83939,
+        "lane_full": 114011,
         "no_read": 0,
         "utd": 594
       },
@@ -513,8 +518,8 @@
       {
         "date": "2026-12-01",
         "ftd": 31,
-        "good": 109421,
-        "lane_full": 117581,
+        "good": 109425,
+        "lane_full": 117599,
         "no_read": 0,
         "utd": 727
       }
@@ -784,11 +789,11 @@
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 36.94,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 295840,
+    "plc_dpmo": 295839,
     "plc_scan_defect": 3.33,
     "sorter_oee": 79.4,
-    "plc_total_units": 5039712,
-    "plc_good_diverts": 1687099,
+    "plc_total_units": 5039722,
+    "plc_good_diverts": 1687107,
     "plc_total_defects": 1490947
   },
   "shift_report": {
@@ -806,11 +811,11 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01232_02",
-        "duration_min": 54295.1
+        "duration_min": 54296.2
       },
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 19012.6
+        "duration_min": 19013.7
       }
     ],
     "cp02": []
@@ -818,53 +823,57 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 105459.9
+      "duration_min": 105461.0
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 56268.5
+      "duration_min": 56269.7
     },
     {
       "name": "CP56 Tote Take Away EE56702_3",
-      "duration_min": 54920.7
+      "duration_min": 54921.8
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 54882.2
+      "duration_min": 54883.3
     },
     {
       "name": "CP53 EACH TO SORT MDR53448_01",
-      "duration_min": 54863.3
+      "duration_min": 54864.5
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 11831.4
+      "duration_min": 11832.6
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 4688.0
+      "duration_min": 4689.1
     },
     {
       "name": "CP62_RPND MDR62450_37",
-      "duration_min": 4657.2
+      "duration_min": 4658.4
     },
     {
       "name": "CP62_RPND MDR62351_37",
-      "duration_min": 2159.4
+      "duration_min": 2160.5
     },
     {
       "name": "CP62_RPND BRB62258",
-      "duration_min": 2159.4
+      "duration_min": 2160.5
     },
     {
       "name": "CP62_RPND MDR62450_03",
-      "duration_min": 1897.5
+      "duration_min": 1898.7
     }
   ],
   "active_outbound_north": [
     {
       "name": "CP77 Fluid Load NorthEast DD336 MDR77220_03",
-      "duration_min": 5.7
+      "duration_min": 6.9
+    },
+    {
+      "name": "CP77 Fluid Load NorthEast DD335 MDR77320_03",
+      "duration_min": 0.1
     }
   ],
   "shoe_sorter": {
