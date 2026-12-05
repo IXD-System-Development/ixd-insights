@@ -1,18 +1,18 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-05 14:41:46",
+  "timestamp": "2026-12-05 14:42:39",
   "site": "VGT2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-05 14:41",
+  "_pushed_at": "2026-12-05 14:42",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2412,
+    "speed": 2384,
     "state": "running",
     "active_faults": [],
     "in_dtw": false,
-    "items_recirculating": 1,
+    "items_recirculating": 0,
     "occupancy_pct": 1.8
   },
   "config": {
@@ -36,9 +36,9 @@
     },
     {
       "label": "Scn1",
-      "nr_pct": 97.41,
+      "nr_pct": 97.6,
       "good": 3,
-      "noread": 113
+      "noread": 122
     },
     {
       "label": "Scn3",
@@ -54,9 +54,9 @@
     }
   ],
   "lifetime": {
-    "sorted": 53,
+    "sorted": 55,
     "recirculated": 40,
-    "recirc_pct": 75.47
+    "recirc_pct": 72.73
   },
   "chutes": {
     "locked_out": 11,
@@ -67,82 +67,82 @@
     {
       "index": 0,
       "error": false,
-      "carrier": 335
+      "carrier": 542
     },
     {
       "index": 1,
       "error": false,
-      "carrier": 2284
+      "carrier": 151
     },
     {
       "index": 2,
       "error": false,
-      "carrier": 2256
+      "carrier": 123
     },
     {
       "index": 3,
       "error": false,
-      "carrier": 2184
+      "carrier": 51
     },
     {
       "index": 4,
       "error": false,
-      "carrier": 2062
+      "carrier": 2269
     },
     {
       "index": 5,
-      "error": false,
-      "carrier": 2030
+      "error": true,
+      "carrier": 2237
     },
     {
       "index": 6,
       "error": false,
-      "carrier": 1636
+      "carrier": 1843
     },
     {
       "index": 7,
       "error": false,
-      "carrier": 1574
+      "carrier": 1781
     },
     {
       "index": 8,
       "error": false,
-      "carrier": 1481
+      "carrier": 1689
     },
     {
       "index": 9,
       "error": false,
-      "carrier": 1108
+      "carrier": 1315
     },
     {
       "index": 10,
       "error": false,
-      "carrier": 1063
+      "carrier": 1270
     },
     {
       "index": 11,
       "error": false,
-      "carrier": 988
+      "carrier": 1195
     },
     {
       "index": 12,
       "error": false,
-      "carrier": 908
+      "carrier": 1115
     },
     {
       "index": 13,
       "error": false,
-      "carrier": 876
+      "carrier": 1083
     },
     {
       "index": 14,
       "error": false,
-      "carrier": 491
+      "carrier": 699
     },
     {
       "index": 15,
       "error": false,
-      "carrier": 408
+      "carrier": 616
     }
   ],
   "induct_ctbcrb": {
@@ -227,7 +227,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -367,26 +367,26 @@
     }
   ],
   "weekly": {
-    "scan_defect_pct": 96.89,
-    "plc_scanner_nr_pct": 96.89,
-    "recirc_pct": 75.47,
-    "plc_recirc_pct": 75.47,
-    "inducted": 53,
-    "diverted": 53,
-    "lane_full_pct": 43.01,
-    "plc_lane_full_pct": 43.01,
+    "scan_defect_pct": 96.97,
+    "plc_scanner_nr_pct": 96.97,
+    "recirc_pct": 72.73,
+    "plc_recirc_pct": 72.73,
+    "inducted": 55,
+    "diverted": 55,
+    "lane_full_pct": 42.11,
+    "plc_lane_full_pct": 42.11,
     "plc_fpy": 52.98,
     "sorter_fpy_icw": 52.98,
     "plc_ftd_pct": 47.02,
     "mhe_defect_icw": 47.02,
     "plc_mhe_defect": 47.02,
-    "plc_good_diverts": 4169784,
+    "plc_good_diverts": 4169786,
     "plc_total_defects": 3701195,
-    "plc_total_units": 7870979,
-    "oee_good_divert": 4169784,
+    "plc_total_units": 7870981,
+    "oee_good_divert": 4169786,
     "oee_failed_divert": 3701195,
     "oee_lane_full": 40,
-    "oee_no_read": 343,
+    "oee_no_read": 352,
     "iob_trips": 723,
     "iob_downtime_min": 3794.6,
     "estop_events": 921,
@@ -461,6 +461,11 @@
     ]
   },
   "priority_actions": [
+    {
+      "text": "WPT faults (1 positions) — pull carrier MCBs",
+      "severity": "HIGH",
+      "component": "WPT CTB/CRB"
+    },
     {
       "text": "Clear 14 chute jam(s)",
       "severity": "HIGH",
