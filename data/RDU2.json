@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-09 05:48:41 EST",
+  "timestamp": "2026-12-09 05:49:52 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-09 05:48",
+  "_pushed_at": "2026-12-09 05:49",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2394,
+    "speed": 2393,
     "active_faults": [],
     "in_dtw": true
   },
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": true,
-      "carrier": 1958
+      "error": false,
+      "carrier": null
     },
     {
       "index": 13,
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 1
+      "faulted": 0
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -403,9 +403,7 @@
     "8": 1,
     "12": 3818
   },
-  "wpt_fault_start": {
-    "12": "2026-12-09T10:25:17.015489+00:00"
-  },
+  "wpt_fault_start": {},
   "crb_fault_counts": {
     "1": 539,
     "2": 526,
@@ -420,7 +418,7 @@
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 27823808,
+    "sorted": 27823818,
     "recirculated": 53266,
     "recirc_pct": 0.19
   },
@@ -431,7 +429,7 @@
     "oee_failed_divert": 1494556,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1812056,
+    "oee_lane_full": 1812057,
     "oee_max_recirc": 24,
     "oee_no_read": 213571,
     "lane_full_pct": 52.6,
@@ -443,13 +441,13 @@
     "inducted": 1280418,
     "diverted": 1279480,
     "mhe_breakdown": {
-      "ItemScanned": 4107314,
+      "ItemScanned": 4107946,
       "LaneFull": 1395714,
-      "CodeUsed": 1256231,
-      "Ok": 1254935,
-      "TrayspacingHorizontal": 215058,
-      "LaneBlocked": 76913,
-      "MaxRecirculation": 36550,
+      "CodeUsed": 1256233,
+      "Ok": 1254937,
+      "TrayspacingHorizontal": 215070,
+      "LaneBlocked": 77215,
+      "MaxRecirculation": 36551,
       "LaneDisabled": 30631,
       "ItemOnActivatedCarrier": 8774,
       "NoAnswerFromScanner": 495,
@@ -517,7 +515,7 @@
       {
         "date": "2026-12-09",
         "ftd": 15,
-        "good": 55129,
+        "good": 55131,
         "lane_full": 37509,
         "no_read": 0,
         "utd": 321
@@ -674,7 +672,7 @@
     "plc_dpmo": 305701,
     "plc_scan_defect": 3.28,
     "sorter_oee": 79.1,
-    "plc_total_units": 4888999,
+    "plc_total_units": 4889000,
     "plc_good_diverts": 1582345,
     "plc_total_defects": 1494574
   },
@@ -693,7 +691,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 30041.4
+        "duration_min": 30042.6
       }
     ],
     "cp02": []
@@ -701,38 +699,43 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 116488.7
+      "duration_min": 116489.9
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 67297.4
+      "duration_min": 67298.5
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 65911.0
+      "duration_min": 65912.2
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 22860.2
+      "duration_min": 22861.4
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 15716.8
+      "duration_min": 15718.0
     },
     {
       "name": "CP69_cardboard_take_away EE69140_1",
-      "duration_min": 492.6
+      "duration_min": 493.8
     },
     {
       "name": "CP62_RPND MDR624508",
-      "duration_min": 34.5
+      "duration_min": 35.7
     },
     {
       "name": "Shoe Sorter Induct Jam",
-      "duration_min": 7.3
+      "duration_min": 8.4
     }
   ],
-  "active_outbound_north": [],
+  "active_outbound_north": [
+    {
+      "name": "CP91 Pallet Build North MDR91470_01",
+      "duration_min": 0.5
+    }
+  ],
   "shoe_sorter": {
     "profibus_nodes": [
       {
@@ -887,11 +890,5 @@
       "delay_min": 3.5
     }
   ],
-  "priority_actions": [
-    {
-      "text": "Pull MCB carriers at WPT [12]",
-      "severity": "CRITICAL",
-      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
-    }
-  ]
+  "priority_actions": []
 }
