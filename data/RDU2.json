@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-09 05:59:15 EST",
+  "timestamp": "2026-12-09 06:00:25 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-09 05:59",
+  "_pushed_at": "2026-12-09 06:00",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2407,
+    "speed": 2392,
     "active_faults": [],
     "in_dtw": true
   },
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 93
     },
     {
       "index": 13,
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -401,9 +401,11 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 3820
+    "12": 3821
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-09T11:00:18.260423+00:00"
+  },
   "crb_fault_counts": {
     "1": 539,
     "2": 526,
@@ -419,7 +421,7 @@
   },
   "lifetime": {
     "sorted": 27823837,
-    "recirculated": 53267,
+    "recirculated": 53268,
     "recirc_pct": 0.19
   },
   "weekly": {
@@ -441,13 +443,13 @@
     "inducted": 1280516,
     "diverted": 1279576,
     "mhe_breakdown": {
-      "ItemScanned": 4112619,
+      "ItemScanned": 4113257,
       "LaneFull": 1395714,
       "CodeUsed": 1256235,
       "Ok": 1254938,
-      "TrayspacingHorizontal": 215272,
-      "LaneBlocked": 80828,
-      "MaxRecirculation": 36607,
+      "TrayspacingHorizontal": 215301,
+      "LaneBlocked": 81276,
+      "MaxRecirculation": 36619,
       "LaneDisabled": 30631,
       "ItemOnActivatedCarrier": 8774,
       "NoAnswerFromScanner": 495,
@@ -691,7 +693,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 30051.9
+        "duration_min": 30053.1
       }
     ],
     "cp02": []
@@ -699,46 +701,39 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 116499.2
+      "duration_min": 116500.4
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 67307.9
+      "duration_min": 67309.1
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 65921.5
+      "duration_min": 65922.7
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 22870.8
+      "duration_min": 22872.0
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 15727.3
+      "duration_min": 15728.5
     },
     {
       "name": "CP69_cardboard_take_away EE69140_1",
-      "duration_min": 503.2
+      "duration_min": 504.4
     },
     {
       "name": "CP62_RPND MDR624508",
-      "duration_min": 45.1
-    },
-    {
-      "name": "CP53 EACH TO SORT BB53112",
-      "duration_min": 9.3
-    },
-    {
-      "name": "CP53 EACH TO SORT BRB53108",
-      "duration_min": 9.3
-    },
-    {
-      "name": "CP53 EACH TO SORT BB53104",
-      "duration_min": 9.3
+      "duration_min": 46.2
     }
   ],
-  "active_outbound_north": [],
+  "active_outbound_north": [
+    {
+      "name": "CP91 Pallet Build North MDR91470_01",
+      "duration_min": 0.8
+    }
+  ],
   "shoe_sorter": {
     "profibus_nodes": [
       {
@@ -893,5 +888,11 @@
       "delay_min": 3.5
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
