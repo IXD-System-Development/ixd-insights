@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-12 17:28:13 EST",
+  "timestamp": "2026-12-12 17:29:22 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-12 17:28",
+  "_pushed_at": "2026-12-12 17:29",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2408,
+    "speed": 2418,
     "active_faults": [],
     "in_dtw": false
   },
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 1336
     },
     {
       "index": 13,
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -401,9 +401,11 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 4253
+    "12": 4254
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-12T22:29:15.339877+00:00"
+  },
   "crb_fault_counts": {
     "1": 569,
     "2": 558,
@@ -418,7 +420,7 @@
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 28426214,
+    "sorted": 28426215,
     "recirculated": 53674,
     "recirc_pct": 0.19
   },
@@ -441,15 +443,15 @@
     "inducted": 2695027,
     "diverted": 2692821,
     "mhe_breakdown": {
-      "ItemScanned": 4630929,
-      "LaneFull": 1627980,
-      "CodeUsed": 1384941,
-      "Ok": 1383029,
-      "TrayspacingHorizontal": 235776,
-      "LaneBlocked": 106345,
-      "MaxRecirculation": 40902,
+      "ItemScanned": 4631303,
+      "LaneFull": 1628289,
+      "CodeUsed": 1384942,
+      "Ok": 1383030,
+      "TrayspacingHorizontal": 235786,
+      "LaneBlocked": 106366,
+      "MaxRecirculation": 40917,
       "LaneDisabled": 31327,
-      "ItemOnActivatedCarrier": 8187,
+      "ItemOnActivatedCarrier": 8188,
       "LaneJammed": 522,
       "NoActivation": 478,
       "NoAnswerFromScanner": 432,
@@ -516,10 +518,10 @@
       {
         "date": "2026-12-12",
         "ftd": 53,
-        "good": 143363,
-        "lane_full": 249626,
+        "good": 143364,
+        "lane_full": 249933,
         "no_read": 0,
-        "utd": 889
+        "utd": 890
       }
     ],
     "top_ftd_chutes": [
@@ -695,7 +697,7 @@
     "south_upper": [
       {
         "name": "91152 CP90 Pallet Build North Upper",
-        "duration_min": 54.2
+        "duration_min": 55.4
       }
     ],
     "south_lower": [],
@@ -706,7 +708,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 35060.9
+        "duration_min": 35062.1
       }
     ],
     "cp02": []
@@ -714,53 +716,53 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 121508.2
+      "duration_min": 121509.4
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 72316.9
+      "duration_min": 72318.0
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 70930.5
+      "duration_min": 70931.7
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 27879.8
+      "duration_min": 27880.9
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 20736.3
+      "duration_min": 20737.5
     },
     {
       "name": "CP56 Tote Take Away EE56656_2",
-      "duration_min": 262.6
+      "duration_min": 263.7
     },
     {
       "name": "CP53 EACH TO SORT MDR53270_01",
-      "duration_min": 8.0
+      "duration_min": 9.2
     },
     {
       "name": "CP53 EACH TO SORT BB53112",
-      "duration_min": 8.0
+      "duration_min": 9.2
     },
     {
       "name": "CP53 EACH TO SORT BRB53108",
-      "duration_min": 8.0
+      "duration_min": 9.2
     },
     {
       "name": "CP53 EACH TO SORT BB53104",
-      "duration_min": 8.0
+      "duration_min": 9.2
     }
   ],
   "active_outbound_north": [
     {
       "name": "CP94 Robotic Palletizer North MDR94126_01",
-      "duration_min": 15.4
+      "duration_min": 16.6
     },
     {
       "name": "CP77 Fluid Load NorthEast DD335 MDR77320_03",
-      "duration_min": 3.4
+      "duration_min": 4.6
     }
   ],
   "shoe_sorter": {
@@ -917,5 +919,11 @@
       "delay_min": 1.2
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
