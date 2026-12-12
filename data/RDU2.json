@@ -1,16 +1,16 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-12 07:00:06 EST",
+  "timestamp": "2026-12-12 07:01:15 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-12 07:00",
+  "_pushed_at": "2026-12-12 07:01",
   "carrier_count": 2340,
   "sorter": {
-    "running": false,
-    "speed": 0,
+    "running": true,
+    "speed": 2412,
     "active_faults": [],
-    "in_dtw": true
+    "in_dtw": false
   },
   "carriers": {
     "faulted": 2,
@@ -47,27 +47,27 @@
   "ppu": [
     {
       "index": 1,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 2,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 3,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 4,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 5,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 6,
-      "state": "STOPPED"
+      "state": "RUNNING"
     }
   ],
   "wpt": [
@@ -161,7 +161,7 @@
       },
       {
         "index": 2,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 3,
@@ -184,7 +184,7 @@
       "total": 16,
       "faulted": 1
     },
-    "ppu_connections": 0,
+    "ppu_connections": 6,
     "ppu_total": 6
   },
   "lsm_zones": [
@@ -415,8 +415,7 @@
   "crb_fault_start": {
     "1": "2026-12-12T10:30:59.727784+00:00",
     "3": "2026-12-12T10:30:59.727784+00:00",
-    "4": "2026-12-12T10:30:59.727784+00:00",
-    "2": "2026-12-12T10:42:33.265520+00:00"
+    "4": "2026-12-12T10:30:59.727784+00:00"
   },
   "strays": [],
   "chutes": {
@@ -436,7 +435,7 @@
     "oee_failed_divert": 1496246,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1781284,
+    "oee_lane_full": 1781300,
     "oee_max_recirc": 24,
     "oee_no_read": 218524,
     "lane_full_pct": 53.4,
@@ -449,12 +448,12 @@
     "diverted": 2507464,
     "mhe_breakdown": {
       "ItemScanned": 4542616,
-      "LaneFull": 1580447,
+      "LaneFull": 1580448,
       "CodeUsed": 1380565,
       "Ok": 1378948,
       "TrayspacingHorizontal": 232522,
-      "LaneBlocked": 93646,
-      "MaxRecirculation": 38900,
+      "LaneBlocked": 93647,
+      "MaxRecirculation": 38905,
       "LaneDisabled": 33759,
       "ItemOnActivatedCarrier": 8223,
       "NoAnswerFromScanner": 618,
@@ -524,7 +523,7 @@
         "date": "2026-12-12",
         "ftd": 15,
         "good": 51460,
-        "lane_full": 88577,
+        "lane_full": 88587,
         "no_read": 0,
         "utd": 347
       }
@@ -677,17 +676,17 @@
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 37.27,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 313033,
+    "plc_dpmo": 313032,
     "plc_scan_defect": 3.27,
     "sorter_oee": 79.4,
-    "plc_total_units": 4779896,
+    "plc_total_units": 4779912,
     "plc_good_diverts": 1502324,
     "plc_total_defects": 1496264
   },
   "shift_report": {
-    "shift_label": "Day Shift (7am - 7pm EST)",
-    "generated_at": "2026-12-12 00:00 UTC",
-    "text": "\ud83d\udccb SHIFT SUMMARY REPORT\n\ud83d\udd53 Day Shift (7am - 7pm EST)\n2026-12-12 00:00 UTC\n\n\ud83d\udea8 TOP 10 MOST FREQUENT JAMS\n  1. CP53 EACH TO SORT BB53112 \u2014 109x\n  2. CP53 EACH TO SORT BRB53108 \u2014 109x\n  3. CP53 EACH TO SORT BB53104 \u2014 109x\n  4. CP34 North Jackpot MDR34367_03 \u2014 50x\n  5. CP62_RPND MDR62358_01 \u2014 25x\n  6. CP33 South Jackpot and Bypass MDR33324_02 \u2014 21x\n  7. CP34 North Jackpot MDR34367_02 \u2014 20x\n  8. CP33 South Jackpot and Bypass MDR33216_01 \u2014 17x\n  9. CP62_RPND MDR62450_34 \u2014 12x\n  10. CP77 Fluid Load NorthEast DD336 MDR77220_03 \u2014 11x\n  \u2022 Total jams: 691 | Duration: 3480 min (58.0 hrs)\n\n\u26a0\ufe0f IOB TRIPS\n  IOB-1: 1 trip(s), 6 min\n  \u2022 Total: 1 trip(s), 6 min downtime\n\n\u2699\ufe0f SORTER FAULTS\n  No sorter faults this shift.\n\n\ud83d\uded1 ESTOP DOWNTIME\n  No estop events this shift.\n\n\ud83d\udcf7 SCANNER REPORT\n  Scanner 1: 19,207,389 good | 699,671 noread | 202,260 multi\n  Scanner 2: 21,307,546 good | 631,049 noread | 208,995 multi\n  Scanner 3: 21,081,281 good | 651,258 noread | 185,244 multi\n  Scanner 4: 22,034,465 good | 847,975 noread | 253,103 multi\n  \u2022 Rate: 95.8% good | 3.2% noread | 1.0% multi\n\n\ud83d\ude9a TOP 4 FAULTED CARRIERS\n  1. CA0160 \u2014 48 (Comm:16, MNR:32)\n  2. CA0849 \u2014 39 (Comm:13, MNR:26)\n  3. CA0204 \u2014 18 (Comm:6, MNR:12)\n  4. CA2029 \u2014 3 (Comm:1, MNR:2)\n\n\ud83d\udce6 CROSSBELT INDUCTION\n  DYN-10-C: 6,405\n  DYN-01-A: 5,615\n  Main Router Induct: 5,615\n  DYN-03-A: 5,530\n  DYN-02-A: 5,350\n  DYN-12-C: 5,257\n  DYN-11-C: 5,044\n  PIDs (combined): 47,977\n  \u2022 Total inducted: 85,331\n\n\ud83d\udce4 CROSSBELT DIVERTS\n  \u2705 Successful: 85,210\n  \ud83d\udd04 Lane Full (recirculated): 201,681\n  \u274c No Activation (FTD): 26\n  \u26a0\ufe0f Item On Carrier (UTD): 483\n  \u2022 Total diverted: 87,069\n\n\ud83d\udd0c CTB/CRB FAULT COUNT (this shift)\n  CRB 1: +133 faults this shift (lifetime: 611,138)\n  CRB 2: +134 faults this shift (lifetime: 768,272)\n  CRB 3: +134 faults this shift (lifetime: 665,829)\n  CRB 4: +132 faults this shift (lifetime: 727,697)\n\n\ud83d\udd34 WPT CTB/CRB HEALTH CHECK [0-15]\n  FAULTED: [12] MCB 718\n\n\ud83d\udce1 DISCHARGE CTB COMM STATUS [1-47]\n  COMM FAILED: CTB 01, CTB 02, CTB 03, CTB 04\n  Total: 4 of 47 faulted\n\n\u23f1\ufe0f LATE STARTUP AFTER DTW\n  DTW ended 2026-12-10T19:00 \u2192 Sorter started +4.6 min late\n  DTW ended 2026-12-10T23:00 \u2192 Sorter started +2.3 min late\n  DTW ended 2026-12-11T02:31 \u2192 Sorter started +7.0 min late\n  DTW ended 2026-12-11T07:01 \u2192 Sorter started +1.2 min late\n  DTW ended 2026-12-11T11:00 \u2192 Sorter started +17.5 min late\n  DTW ended 2026-12-11T14:30 \u2192 Sorter started +4.7 min late\n  \u2022 Total startup delay this week: 82 min"
+    "shift_label": "Night Shift (7pm - 7am EST)",
+    "generated_at": "2026-12-12 12:00 UTC",
+    "text": "\ud83d\udccb SHIFT SUMMARY REPORT\n\ud83d\udd53 Night Shift (7pm - 7am EST)\n2026-12-12 12:00 UTC\n\n\ud83d\udea8 TOP 10 MOST FREQUENT JAMS\n  1. CP53 EACH TO SORT BB53104 \u2014 110x\n  2. CP53 EACH TO SORT BB53112 \u2014 109x\n  3. CP53 EACH TO SORT BRB53108 \u2014 109x\n  4. CP33 South Jackpot and Bypass MDR33324_02 \u2014 93x\n  5. CP53 EACH TO SORT MDR53270_01 \u2014 52x\n  6. CP60 ATR_UIS BB60204 \u2014 24x\n  7. CP62_RPND MDR62351_40 \u2014 23x\n  8. CP62_RPND MDR62356_02 \u2014 20x\n  9. CP62_RPND MDR623517 \u2014 20x\n  10. CP62_RPND MDR62351_25 \u2014 19x\n  \u2022 Total jams: 870 | Duration: 4102 min (68.4 hrs)\n\n\u26a0\ufe0f IOB TRIPS\n  No IOB trips this shift.\n\n\u2699\ufe0f SORTER FAULTS\n  No sorter faults this shift.\n\n\ud83d\uded1 ESTOP DOWNTIME\n  No estop events this shift.\n\n\ud83d\udcf7 SCANNER REPORT\n  Scanner 1: 19,279,842 good | 700,950 noread | 202,648 multi\n  Scanner 2: 21,378,662 good | 631,980 noread | 209,407 multi\n  Scanner 3: 21,157,505 good | 652,633 noread | 185,694 multi\n  Scanner 4: 22,118,521 good | 849,197 noread | 253,678 multi\n  \u2022 Rate: 95.8% good | 3.2% noread | 1.0% multi\n\n\ud83d\ude9a TOP 4 FAULTED CARRIERS\n  1. CA2029 \u2014 189 (Comm:63, MNR:126)\n  2. CA2206 \u2014 30 (Comm:10, MNR:20)\n  3. CA2011 \u2014 1 (Comm:1)\n\n\ud83d\udce6 CROSSBELT INDUCTION\n  DYN-10-C: 8,551\n  DYN-11-C: 7,514\n  DYN-03-A: 6,409\n  Main Router Induct: 6,076\n  DYN-01-A: 6,076\n  DYN-12-C: 5,819\n  DYN-02-A: 5,675\n  PIDs (combined): 54,216\n  \u2022 Total inducted: 97,667\n\n\ud83d\udce4 CROSSBELT DIVERTS\n  \u2705 Successful: 97,524\n  \ud83d\udd04 Lane Full (recirculated): 196,320\n  \u274c No Activation (FTD): 33\n  \u26a0\ufe0f Item On Carrier (UTD): 707\n  \u2022 Total diverted: 98,403\n\n\ud83d\udd0c CTB/CRB FAULT COUNT (this shift)\n  CRB 1: +138 faults this shift (lifetime: 611,276)\n  CRB 2: +140 faults this shift (lifetime: 768,412)\n  CRB 3: +138 faults this shift (lifetime: 665,967)\n  CRB 4: +140 faults this shift (lifetime: 727,837)\n\n\ud83d\udd34 WPT CTB/CRB HEALTH CHECK [0-15]\n  FAULTED: [12] MCB 738\n\n\ud83d\udce1 DISCHARGE CTB COMM STATUS [1-47]\n  COMM FAILED: CTB 01, CTB 02, CTB 03, CTB 04\n  Total: 4 of 47 faulted\n\n\u23f1\ufe0f LATE STARTUP AFTER DTW\n  DTW ended 2026-12-11T07:01 \u2192 Sorter started +1.2 min late\n  DTW ended 2026-12-11T11:00 \u2192 Sorter started +17.5 min late\n  DTW ended 2026-12-11T14:30 \u2192 Sorter started +4.7 min late\n  DTW ended 2026-12-11T19:01 \u2192 Sorter started +1.2 min late\n  DTW ended 2026-12-11T23:01 \u2192 Sorter started +2.3 min late\n  DTW ended 2026-12-12T02:30 \u2192 Sorter started +7.0 min late\n  \u2022 Total startup delay this week: 83 min"
   },
   "active_jams": {
     "south_upper": [],
@@ -699,7 +698,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 34432.8
+        "duration_min": 34434.0
       }
     ],
     "cp02": []
@@ -707,35 +706,31 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 120880.1
+      "duration_min": 120881.2
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 71688.8
+      "duration_min": 71689.9
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 70302.4
+      "duration_min": 70303.5
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 27251.7
+      "duration_min": 27252.8
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 20108.2
-    },
-    {
-      "name": "CP33 South Jackpot and Bypass MDR33324_02",
-      "duration_min": 3.9
+      "duration_min": 20109.4
     },
     {
       "name": "CP60 ATR_UIS BB60204",
-      "duration_min": 2.2
+      "duration_min": 3.4
     },
     {
       "name": "CP62_RPND MDR62450_35",
-      "duration_min": 2.2
+      "duration_min": 3.4
     }
   ],
   "active_outbound_north": [],
