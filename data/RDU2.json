@@ -1,24 +1,24 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-14 10:05:50 EST",
+  "timestamp": "2026-12-14 10:07:02 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-14 10:05",
+  "_pushed_at": "2026-12-14 10:07",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2392,
+    "speed": 2376,
     "active_faults": [],
     "in_dtw": false
   },
   "carriers": {
-    "faulted": 2,
+    "faulted": 1,
     "disabled": 15,
-    "available": 2323,
+    "available": 2324,
     "occupied": 2053,
-    "empty": 270,
-    "empty_pct": 11.5,
+    "empty": 271,
+    "empty_pct": 11.6,
     "availability_pct": 99.3
   },
   "config": {
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 115
     },
     {
       "index": 13,
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -401,9 +401,11 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 4463
+    "12": 4464
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-14T15:06:53.246947+00:00"
+  },
   "crb_fault_counts": {
     "1": 579,
     "2": 568,
@@ -418,21 +420,21 @@
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 28697865,
-    "recirculated": 53910,
+    "sorted": 28698106,
+    "recirculated": 53912,
     "recirc_pct": 0.19
   },
   "weekly": {
     "scan_defect_pct": 0.0,
     "recirc_pct": 0.19,
-    "oee_good_divert": 1549586,
-    "oee_failed_divert": 1497099,
+    "oee_good_divert": 1549666,
+    "oee_failed_divert": 1497100,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1805482,
+    "oee_lane_full": 1805494,
     "oee_max_recirc": 24,
     "oee_no_read": 221257,
-    "lane_full_pct": 55.1,
+    "lane_full_pct": 55.2,
     "sorter_ote": 78.6,
     "downtime_pct": 0.0,
     "sorter_fpy_icw": 39.3,
@@ -441,15 +443,15 @@
     "inducted": 532932,
     "diverted": 532510,
     "mhe_breakdown": {
-      "ItemScanned": 4741997,
-      "LaneFull": 1712529,
-      "CodeUsed": 1394830,
-      "Ok": 1392306,
-      "TrayspacingHorizontal": 262761,
-      "LaneBlocked": 113391,
+      "ItemScanned": 4741978,
+      "LaneFull": 1712639,
+      "CodeUsed": 1394563,
+      "Ok": 1392043,
+      "TrayspacingHorizontal": 262814,
+      "LaneBlocked": 113392,
       "MaxRecirculation": 38869,
-      "LaneDisabled": 17363,
-      "ItemOnActivatedCarrier": 8333,
+      "LaneDisabled": 17366,
+      "ItemOnActivatedCarrier": 8335,
       "LaneJammed": 539,
       "NoActivation": 452,
       "NoAnswerFromScanner": 126,
@@ -460,10 +462,10 @@
       {
         "date": "2026-12-07",
         "ftd": 58,
-        "good": 122094,
-        "lane_full": 97162,
+        "good": 121677,
+        "lane_full": 97049,
         "no_read": 0,
-        "utd": 644
+        "utd": 643
       },
       {
         "date": "2026-12-08",
@@ -516,10 +518,10 @@
       {
         "date": "2026-12-14",
         "ftd": 17,
-        "good": 83451,
-        "lane_full": 102359,
+        "good": 83587,
+        "lane_full": 102574,
         "no_read": 0,
-        "utd": 413
+        "utd": 416
       }
     ],
     "top_ftd_chutes": [
@@ -598,11 +600,11 @@
       {
         "name": "CA2029",
         "comm": 0,
-        "mnr": 260,
+        "mnr": 256,
         "cal": 0,
         "clock": 0,
         "current_limit": 0,
-        "total": 260
+        "total": 256
       },
       {
         "name": "CA0007",
@@ -697,12 +699,12 @@
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 37.21,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 308543,
+    "plc_dpmo": 308538,
     "plc_scan_defect": 3.25,
     "sorter_oee": 78.5,
-    "plc_total_units": 4852209,
-    "plc_good_diverts": 1549586,
-    "plc_total_defects": 1497117
+    "plc_total_units": 4852302,
+    "plc_good_diverts": 1549666,
+    "plc_total_defects": 1497118
   },
   "shift_report": {
     "shift_label": "Night Shift (7pm - 7am EST)",
@@ -719,7 +721,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 37498.5
+        "duration_min": 37499.7
       }
     ],
     "cp02": []
@@ -727,49 +729,53 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 123945.8
+      "duration_min": 123947.0
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 74754.5
+      "duration_min": 74755.7
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 73368.1
+      "duration_min": 73369.3
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 30317.4
+      "duration_min": 30318.6
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 23173.9
+      "duration_min": 23175.1
     },
     {
       "name": "CP56 Tote Take Away EE56656_2",
-      "duration_min": 2700.2
+      "duration_min": 2701.4
     },
     {
       "name": "CP56 Tote Take Away EE56702_6",
-      "duration_min": 9.7
+      "duration_min": 10.9
     },
     {
       "name": "CP53 EACH TO SORT BB53112",
-      "duration_min": 1.1
+      "duration_min": 2.3
     },
     {
       "name": "CP53 EACH TO SORT BRB53108",
-      "duration_min": 1.1
+      "duration_min": 2.3
     },
     {
       "name": "CP53 EACH TO SORT BB53104",
-      "duration_min": 1.1
+      "duration_min": 2.3
+    },
+    {
+      "name": "CP56 Tote Take Away MDR56420_01",
+      "duration_min": 0.6
     }
   ],
   "active_outbound_north": [
     {
       "name": "CP94 Robotic Palletizer North MDR94164_04",
-      "duration_min": 1.6
+      "duration_min": 2.8
     }
   ],
   "shoe_sorter": {
@@ -926,5 +932,11 @@
       "delay_min": 2.3
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
