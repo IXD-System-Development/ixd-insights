@@ -1,19 +1,19 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-15 10:01:35",
+  "timestamp": "2026-12-15 10:02:26",
   "site": "VGT2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-15 10:01",
+  "_pushed_at": "2026-12-15 10:02",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2399,
+    "speed": 2408,
     "state": "running",
     "active_faults": [],
     "in_dtw": false,
-    "items_recirculating": 216,
-    "occupancy_pct": 65.2
+    "items_recirculating": 232,
+    "occupancy_pct": 64.9
   },
   "config": {
     "max_recirc": 5,
@@ -31,30 +31,30 @@
     {
       "label": "Scn0",
       "nr_pct": 6.13,
-      "good": 303184,
-      "noread": 16326
+      "good": 303286,
+      "noread": 16330
     },
     {
       "label": "Scn1",
       "nr_pct": 7.36,
-      "good": 374900,
-      "noread": 24773
+      "good": 375026,
+      "noread": 24779
     },
     {
       "label": "Scn3",
       "nr_pct": 6.58,
-      "good": 364659,
-      "noread": 21452
+      "good": 364802,
+      "noread": 21455
     },
     {
       "label": "Scn4",
       "nr_pct": 5.29,
-      "good": 376310,
-      "noread": 16966
+      "good": 376416,
+      "noread": 16970
     }
   ],
   "lifetime": {
-    "sorted": 620683,
+    "sorted": 620869,
     "recirculated": 1104,
     "recirc_pct": 0.18
   },
@@ -67,82 +67,82 @@
     {
       "index": 0,
       "error": false,
-      "carrier": 1681
+      "carrier": 1886
     },
     {
       "index": 1,
       "error": false,
-      "carrier": 1290
+      "carrier": 1496
     },
     {
       "index": 2,
       "error": false,
-      "carrier": 1261
+      "carrier": 1467
     },
     {
       "index": 3,
       "error": false,
-      "carrier": 1190
+      "carrier": 1395
     },
     {
       "index": 4,
       "error": false,
-      "carrier": 1068
+      "carrier": 1273
     },
     {
       "index": 5,
-      "error": false,
-      "carrier": 1036
+      "error": true,
+      "carrier": 1241
     },
     {
       "index": 6,
       "error": false,
-      "carrier": 642
+      "carrier": 847
     },
     {
       "index": 7,
       "error": false,
-      "carrier": 580
+      "carrier": 785
     },
     {
       "index": 8,
       "error": false,
-      "carrier": 487
+      "carrier": 693
     },
     {
       "index": 9,
       "error": false,
-      "carrier": 114
+      "carrier": 319
     },
     {
       "index": 10,
       "error": false,
-      "carrier": 69
+      "carrier": 274
     },
     {
       "index": 11,
       "error": false,
-      "carrier": 2334
+      "carrier": 199
     },
     {
       "index": 12,
       "error": false,
-      "carrier": 2254
+      "carrier": 119
     },
     {
       "index": 13,
       "error": false,
-      "carrier": 2222
+      "carrier": 87
     },
     {
       "index": 14,
       "error": false,
-      "carrier": 1837
+      "carrier": 2042
     },
     {
       "index": 15,
       "error": false,
-      "carrier": 1754
+      "carrier": 1959
     }
   ],
   "induct_ctbcrb": {
@@ -227,7 +227,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -367,12 +367,12 @@
     }
   ],
   "weekly": {
-    "scan_defect_pct": 6.36,
-    "plc_scanner_nr_pct": 6.36,
+    "scan_defect_pct": 6.35,
+    "plc_scanner_nr_pct": 6.35,
     "recirc_pct": 0.18,
     "plc_recirc_pct": 0.18,
-    "inducted": 620683,
-    "diverted": 620683,
+    "inducted": 620869,
+    "diverted": 620869,
     "lane_full_pct": 0.18,
     "plc_lane_full_pct": 0.18,
     "plc_fpy": 49.93,
@@ -380,13 +380,13 @@
     "plc_ftd_pct": 50.07,
     "mhe_defect_icw": 50.07,
     "plc_mhe_defect": 50.07,
-    "plc_good_diverts": 3740767,
-    "plc_total_defects": 3751869,
-    "plc_total_units": 7492636,
-    "oee_good_divert": 3740767,
-    "oee_failed_divert": 3751869,
+    "plc_good_diverts": 3740908,
+    "plc_total_defects": 3751872,
+    "plc_total_units": 7492780,
+    "oee_good_divert": 3740908,
+    "oee_failed_divert": 3751872,
     "oee_lane_full": 1104,
-    "oee_no_read": 79517,
+    "oee_no_read": 79534,
     "iob_trips": 737,
     "iob_downtime_min": 3845.0,
     "estop_events": 980,
@@ -454,13 +454,18 @@
       },
       {
         "icw_id": 7,
-        "good": 5806,
+        "good": 5809,
         "ftd": 58268,
         "fail_pct": 90.9
       }
     ]
   },
   "priority_actions": [
+    {
+      "text": "WPT faults (1 positions) — pull carrier MCBs",
+      "severity": "HIGH",
+      "component": "WPT CTB/CRB"
+    },
     {
       "text": "Clear 14 chute jam(s)",
       "severity": "HIGH",
