@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-17 23:02:21 EST",
+  "timestamp": "2026-12-17 23:03:31 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-17 23:02",
+  "_pushed_at": "2026-12-17 23:03",
   "carrier_count": 2340,
   "sorter": {
-    "running": false,
-    "speed": 0,
+    "running": true,
+    "speed": 2410,
     "active_faults": [],
     "in_dtw": false
   },
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 1484
     },
     {
       "index": 13,
@@ -157,19 +157,19 @@
     "units": [
       {
         "index": 1,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 2,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 3,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 4,
-        "connection_faulted": true
+        "connection_faulted": false
       }
     ]
   },
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -401,40 +401,37 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 4749
+    "12": 4750
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-18T04:03:23.461643+00:00"
+  },
   "crb_fault_counts": {
     "1": 613,
     "2": 602,
     "3": 605,
     "4": 607
   },
-  "crb_fault_start": {
-    "1": "2026-12-18T03:30:58.119752+00:00",
-    "2": "2026-12-18T03:30:58.119752+00:00",
-    "3": "2026-12-18T03:30:58.119752+00:00",
-    "4": "2026-12-18T03:30:58.119752+00:00"
-  },
+  "crb_fault_start": {},
   "strays": [],
   "chutes": {
-    "locked_out": 8,
+    "locked_out": 29,
     "inhibited": 1,
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 29230707,
+    "sorted": 29230713,
     "recirculated": 54326,
     "recirc_pct": 0.19
   },
   "weekly": {
     "scan_defect_pct": 0.0,
     "recirc_pct": 0.19,
-    "oee_good_divert": 1613385,
+    "oee_good_divert": 1613393,
     "oee_failed_divert": 1499213,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1777400,
+    "oee_lane_full": 1777411,
     "oee_max_recirc": 24,
     "oee_no_read": 225800,
     "lane_full_pct": 59.9,
@@ -446,13 +443,13 @@
     "inducted": 1839508,
     "diverted": 1837824,
     "mhe_breakdown": {
-      "ItemScanned": 4831962,
-      "LaneFull": 1942723,
-      "CodeUsed": 1301611,
-      "Ok": 1298786,
-      "TrayspacingHorizontal": 316876,
-      "LaneBlocked": 111099,
-      "MaxRecirculation": 45595,
+      "ItemScanned": 4832483,
+      "LaneFull": 1942775,
+      "CodeUsed": 1301631,
+      "Ok": 1298805,
+      "TrayspacingHorizontal": 316900,
+      "LaneBlocked": 111140,
+      "MaxRecirculation": 45612,
       "LaneDisabled": 15771,
       "ItemOnActivatedCarrier": 9069,
       "LaneJammed": 4078,
@@ -464,8 +461,8 @@
       {
         "date": "2026-12-10",
         "ftd": 5,
-        "good": 9609,
-        "lane_full": 4640,
+        "good": 9608,
+        "lane_full": 4634,
         "no_read": 0,
         "utd": 74
       },
@@ -520,8 +517,8 @@
       {
         "date": "2026-12-17",
         "ftd": 54,
-        "good": 193547,
-        "lane_full": 341493,
+        "good": 193567,
+        "lane_full": 341553,
         "no_read": 6,
         "utd": 1614
       }
@@ -791,11 +788,11 @@
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 36.35,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 306589,
+    "plc_dpmo": 306588,
     "plc_scan_defect": 3.24,
     "sorter_oee": 78.9,
-    "plc_total_units": 4890040,
-    "plc_good_diverts": 1613385,
+    "plc_total_units": 4890059,
+    "plc_good_diverts": 1613393,
     "plc_total_defects": 1499231
   },
   "shift_report": {
@@ -813,7 +810,7 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 42595.0
+        "duration_min": 42596.2
       }
     ],
     "cp02": []
@@ -821,31 +818,43 @@
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 129042.3
+      "duration_min": 129043.5
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 79851.0
+      "duration_min": 79852.2
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 78464.6
+      "duration_min": 78465.8
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_04",
-      "duration_min": 35413.9
+      "duration_min": 35415.1
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 28270.4
+      "duration_min": 28271.6
     },
     {
       "name": "CP56 Tote Take Away EE56656_2",
-      "duration_min": 7796.7
+      "duration_min": 7797.9
     },
     {
       "name": "CP34 North Jackpot BRB34308",
-      "duration_min": 7.7
+      "duration_min": 8.8
+    },
+    {
+      "name": "CP53 EACH TO SORT BB53112",
+      "duration_min": 0.4
+    },
+    {
+      "name": "CP53 EACH TO SORT BRB53108",
+      "duration_min": 0.3
+    },
+    {
+      "name": "CP53 EACH TO SORT BB53104",
+      "duration_min": 0.3
     }
   ],
   "active_outbound_north": [],
@@ -902,11 +911,6 @@
     "icw_stats": {}
   },
   "dtw_overshoots": [
-    {
-      "dtw_ended": "2026-12-14T07:00:52.000385-05:00",
-      "sorter_started": "2026-12-14T07:03:11.736483-05:00",
-      "delay_min": 2.3
-    },
     {
       "dtw_ended": "2026-12-14T11:00:33.705254-05:00",
       "sorter_started": "2026-12-14T11:01:43.561619-05:00",
@@ -1001,7 +1005,18 @@
       "dtw_ended": "2026-12-17T19:00:35.834385-05:00",
       "sorter_started": "2026-12-17T19:02:55.044995-05:00",
       "delay_min": 2.3
+    },
+    {
+      "dtw_ended": "2026-12-17T23:01:11.926544-05:00",
+      "sorter_started": "2026-12-17T23:03:31.393761-05:00",
+      "delay_min": 2.3
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
