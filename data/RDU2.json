@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-22 23:05:28 EST",
+  "timestamp": "2026-12-22 23:06:40 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-22 23:05",
+  "_pushed_at": "2026-12-22 23:06",
   "carrier_count": 2340,
   "sorter": {
-    "running": false,
-    "speed": 0,
+    "running": true,
+    "speed": 2400,
     "active_faults": [],
     "in_dtw": false
   },
@@ -47,27 +47,27 @@
   "ppu": [
     {
       "index": 1,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 2,
-      "state": "ERROR"
+      "state": "RUNNING"
     },
     {
       "index": 3,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 4,
-      "state": "WARNING"
+      "state": "RUNNING"
     },
     {
       "index": 5,
-      "state": "ERROR"
+      "state": "RUNNING"
     },
     {
       "index": 6,
-      "state": "ERROR"
+      "state": "RUNNING"
     }
   ],
   "wpt": [
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 857
     },
     {
       "index": 13,
@@ -157,19 +157,19 @@
     "units": [
       {
         "index": 1,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 2,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 3,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 4,
-        "connection_faulted": true
+        "connection_faulted": false
       }
     ]
   },
@@ -182,9 +182,9 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
-    "ppu_connections": 0,
+    "ppu_connections": 6,
     "ppu_total": 6
   },
   "lsm_zones": [
@@ -401,40 +401,37 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 5055
+    "12": 5056
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-23T04:06:30.592638+00:00"
+  },
   "crb_fault_counts": {
     "1": 659,
     "2": 649,
     "3": 652,
     "4": 656
   },
-  "crb_fault_start": {
-    "1": "2026-12-23T03:31:10.666855+00:00",
-    "2": "2026-12-23T03:31:10.666855+00:00",
-    "3": "2026-12-23T03:31:10.666855+00:00",
-    "4": "2026-12-23T03:31:10.666855+00:00"
-  },
+  "crb_fault_start": {},
   "strays": [],
   "chutes": {
-    "locked_out": 10,
-    "inhibited": 1,
+    "locked_out": 21,
+    "inhibited": 2,
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 30065399,
+    "sorted": 30065468,
     "recirculated": 55322,
     "recirc_pct": 0.18
   },
   "weekly": {
     "scan_defect_pct": 0.0,
     "recirc_pct": 0.18,
-    "oee_good_divert": 1627677,
+    "oee_good_divert": 1627697,
     "oee_failed_divert": 1501923,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1711348,
+    "oee_lane_full": 1711359,
     "oee_max_recirc": 24,
     "oee_no_read": 231770,
     "lane_full_pct": 59.5,
@@ -446,17 +443,17 @@
     "inducted": 1242241,
     "diverted": 1240691,
     "mhe_breakdown": {
-      "ItemScanned": 5186895,
-      "LaneFull": 2033879,
-      "CodeUsed": 1385474,
-      "Ok": 1383933,
-      "TrayspacingHorizontal": 375716,
-      "LaneBlocked": 129904,
-      "MaxRecirculation": 53159,
-      "ItemOnActivatedCarrier": 10323,
+      "ItemScanned": 5186798,
+      "LaneFull": 2033902,
+      "CodeUsed": 1385438,
+      "Ok": 1383886,
+      "TrayspacingHorizontal": 375703,
+      "LaneBlocked": 129911,
+      "MaxRecirculation": 53161,
+      "ItemOnActivatedCarrier": 10322,
       "LaneJammed": 9739,
       "LaneDisabled": 7325,
-      "NoActivation": 461,
+      "NoActivation": 460,
       "NoAnswerFromScanner": 9,
       "NotCodeConverted": 1,
       "TrayspacingVertical": 1
@@ -464,11 +461,11 @@
     "daily_defects": [
       {
         "date": "2026-12-15",
-        "ftd": 7,
-        "good": 8704,
-        "lane_full": 2348,
+        "ftd": 6,
+        "good": 8622,
+        "lane_full": 2287,
         "no_read": 0,
-        "utd": 68
+        "utd": 67
       },
       {
         "date": "2026-12-16",
@@ -521,8 +518,8 @@
       {
         "date": "2026-12-22",
         "ftd": 70,
-        "good": 200492,
-        "lane_full": 205189,
+        "good": 200530,
+        "lane_full": 205276,
         "no_read": 0,
         "utd": 1339
       }
@@ -787,16 +784,16 @@
     "estop_downtime_min": 0.0,
     "plc_fpy": 33.62,
     "plc_mhe_defect": 31.03,
-    "plc_ftd_pct": 31.03,
+    "plc_ftd_pct": 31.02,
     "plc_gap_error_pct": 0.0,
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 35.35,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 310255,
+    "plc_dpmo": 310253,
     "plc_scan_defect": 3.21,
     "sorter_oee": 80.3,
-    "plc_total_units": 4840990,
-    "plc_good_diverts": 1627677,
+    "plc_total_units": 4841021,
+    "plc_good_diverts": 1627697,
     "plc_total_defects": 1501941
   },
   "shift_report": {
@@ -814,246 +811,258 @@
     "cp01": [
       {
         "name": "CP01 Inbound MDR01422_05",
-        "duration_min": 49798.2
+        "duration_min": 49799.4
       },
       {
         "name": "CP01 Inbound MDR01422_03",
-        "duration_min": 4498.9
+        "duration_min": 4500.1
       },
       {
         "name": "CP01 Inbound MDR01032_01",
-        "duration_min": 4496.4
+        "duration_min": 4497.6
       },
       {
         "name": "CP01 Inbound MDR01206_01",
-        "duration_min": 4493.7
+        "duration_min": 4494.9
       },
       {
         "name": "CP01 Inbound MDR01222_01",
-        "duration_min": 4070.6
+        "duration_min": 4071.9
       },
       {
         "name": "CP01 Inbound MDR01222_03",
-        "duration_min": 3345.3
+        "duration_min": 3346.5
       },
       {
         "name": "CP01 Inbound MDR01048_01",
-        "duration_min": 3310.5
+        "duration_min": 3311.7
       },
       {
         "name": "CP01 Inbound MDR01022_01",
-        "duration_min": 3300.7
+        "duration_min": 3301.9
       }
     ],
     "cp02": [
       {
         "name": "CP02 Inbound MDR02004_05",
-        "duration_min": 4509.3
+        "duration_min": 4510.5
       },
       {
         "name": "CP02 Inbound MDR02202_03",
-        "duration_min": 3637.8
+        "duration_min": 3639.0
       },
       {
         "name": "CP02 Inbound MDR02214_01",
-        "duration_min": 3026.6
+        "duration_min": 3027.8
       }
     ]
   },
   "active_outbound_south": [
     {
       "name": "CP56 Tote Take Away MDR56618_05",
-      "duration_min": 136245.5
+      "duration_min": 136246.7
     },
     {
       "name": "CP34 North Jackpot MDR34364_04",
-      "duration_min": 87054.1
+      "duration_min": 87055.3
     },
     {
       "name": "CP53 EACH TO SORT MDR53442_01",
-      "duration_min": 85667.8
+      "duration_min": 85669.0
     },
     {
       "name": "Shoe Sorter CP68 lane 7 MDR68407_01",
-      "duration_min": 35473.6
+      "duration_min": 35474.8
     },
     {
       "name": "CP56 Tote Take Away MDR56618_06",
-      "duration_min": 4533.6
+      "duration_min": 4534.8
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33338_03",
-      "duration_min": 4384.4
+      "duration_min": 4385.6
     },
     {
       "name": "CP34 North Jackpot MDR34316_04",
-      "duration_min": 4217.3
+      "duration_min": 4218.5
     },
     {
       "name": "CP34 North Jackpot BB34312",
-      "duration_min": 4201.6
+      "duration_min": 4202.8
     },
     {
       "name": "CP62_RPND MDR62450_33",
-      "duration_min": 3828.0
+      "duration_min": 3829.2
     },
     {
       "name": "CP62_RPND BRB62108",
-      "duration_min": 3743.9
+      "duration_min": 3745.1
     },
     {
       "name": "CP56 Tote Take Away EE56656_2",
-      "duration_min": 3709.6
+      "duration_min": 3710.8
     },
     {
       "name": "CP56 Tote Take Away EE56802_3",
-      "duration_min": 3683.1
+      "duration_min": 3684.3
     },
     {
       "name": "CP60 ATR_UIS BRB60258",
-      "duration_min": 3557.1
+      "duration_min": 3558.3
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_01",
-      "duration_min": 3513.5
+      "duration_min": 3514.7
     },
     {
       "name": "Shoe Sorter CP68 lane 3 MDR68303_03",
-      "duration_min": 3461.5
+      "duration_min": 3462.7
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33119_03",
-      "duration_min": 3450.1
+      "duration_min": 3451.3
     },
     {
       "name": "CP34 North Jackpot MDR34218_03",
-      "duration_min": 3327.1
+      "duration_min": 3328.3
     },
     {
       "name": "CP62_RPND MDR62450_41",
-      "duration_min": 3230.5
+      "duration_min": 3231.7
     },
     {
       "name": "CP62_RPND MDR62351_21",
-      "duration_min": 3116.0
+      "duration_min": 3117.2
     },
     {
       "name": "CP53 EACH TO SORT BRB53260",
-      "duration_min": 3083.9
+      "duration_min": 3085.1
     },
     {
       "name": "CP56 Tote Take Away EE5629_4",
-      "duration_min": 3031.9
+      "duration_min": 3033.1
     },
     {
       "name": "CP69_cardboard_take_away EE69111_4",
-      "duration_min": 3021.4
+      "duration_min": 3022.6
     },
     {
       "name": "CP62_RPND MDR62450_02",
-      "duration_min": 3018.8
+      "duration_min": 3020.0
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33324_02",
-      "duration_min": 2982.3
+      "duration_min": 2983.5
     },
     {
       "name": "CP62_RPND MDR62450_21",
-      "duration_min": 2875.3
+      "duration_min": 2876.5
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33117_04",
-      "duration_min": 2539.9
+      "duration_min": 2541.1
     },
     {
       "name": "CP34 North Jackpot BB34304",
-      "duration_min": 2524.7
+      "duration_min": 2525.9
     },
     {
       "name": "CP69_cardboard_take_away EE69110_2",
-      "duration_min": 2507.9
+      "duration_min": 2509.1
     },
     {
       "name": "CP53 EACH TO SORT MDR53222_12",
-      "duration_min": 2345.0
+      "duration_min": 2346.2
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33328_01",
-      "duration_min": 2312.8
+      "duration_min": 2314.0
     },
     {
       "name": "CP56 Tote Take Away MDR56616_01",
-      "duration_min": 2307.1
+      "duration_min": 2308.3
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33338_02",
-      "duration_min": 2277.6
+      "duration_min": 2278.8
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33130_01",
-      "duration_min": 2270.0
+      "duration_min": 2271.2
     },
     {
       "name": "CP56 Tote Take Away EE56608_6",
-      "duration_min": 2268.0
+      "duration_min": 2269.2
     },
     {
       "name": "CP33 South Jackpot and Bypass MDR33117_03",
-      "duration_min": 2256.9
+      "duration_min": 2258.1
     },
     {
       "name": "CP56 Tote Take Away MDR56622_01",
-      "duration_min": 2231.3
+      "duration_min": 2232.5
     },
     {
       "name": "CP60 ATR_UIS BB60262",
-      "duration_min": 2227.8
+      "duration_min": 2229.0
     },
     {
       "name": "CP56 Tote Take Away EE56702_4",
-      "duration_min": 2225.3
+      "duration_min": 2226.5
     },
     {
       "name": "CP56 Tote Take Away EE56702_5",
-      "duration_min": 2223.7
+      "duration_min": 2224.9
     },
     {
       "name": "CP60 ATR_UIS BRB60208",
-      "duration_min": 1.4
+      "duration_min": 2.6
+    },
+    {
+      "name": "CP53 EACH TO SORT BB53112",
+      "duration_min": 0.9
+    },
+    {
+      "name": "CP53 EACH TO SORT BRB53108",
+      "duration_min": 0.9
+    },
+    {
+      "name": "CP53 EACH TO SORT BB53104",
+      "duration_min": 0.8
     }
   ],
   "active_outbound_north": [
     {
       "name": "CP77 Fluid Load NorthEast DD336 MDR77264_05",
-      "duration_min": 4799.8
+      "duration_min": 4801.0
     },
     {
       "name": "CP77 Fluid Load NorthEast DD334 MDR77120_01",
-      "duration_min": 4467.3
+      "duration_min": 4468.5
     },
     {
       "name": "CP94 Robotic Palletizer North MDR94164_04",
-      "duration_min": 3902.2
+      "duration_min": 3903.4
     },
     {
       "name": "CP91 Pallet Build North MDR91270_01",
-      "duration_min": 3337.7
+      "duration_min": 3338.9
     },
     {
       "name": "CP94 Robotic Palletizer North MDR94126_01",
-      "duration_min": 3275.8
+      "duration_min": 3277.0
     },
     {
       "name": "CP91 Pallet Build North MDR91370_01",
-      "duration_min": 2759.1
+      "duration_min": 2760.3
     },
     {
       "name": "CP91 Pallet Build North MDR91470_01",
-      "duration_min": 2266.3
+      "duration_min": 2267.5
     },
     {
       "name": "CP76 Fluid Load NorthEast DD334 MDR76316_03",
-      "duration_min": 2249.5
+      "duration_min": 2250.7
     }
   ],
   "shoe_sorter": {
@@ -1109,11 +1118,6 @@
     "icw_stats": {}
   },
   "dtw_overshoots": [
-    {
-      "dtw_ended": "2026-12-19T11:01:12.426520-05:00",
-      "sorter_started": "2026-12-19T11:03:31.282821-05:00",
-      "delay_min": 2.3
-    },
     {
       "dtw_ended": "2026-12-19T14:30:29.879171-05:00",
       "sorter_started": "2026-12-19T14:37:27.619894-05:00",
@@ -1208,7 +1212,18 @@
       "dtw_ended": "2026-12-22T19:01:09.988375-05:00",
       "sorter_started": "2026-12-22T19:02:20.356824-05:00",
       "delay_min": 1.2
+    },
+    {
+      "dtw_ended": "2026-12-22T23:00:42.400231-05:00",
+      "sorter_started": "2026-12-22T23:06:40.431084-05:00",
+      "delay_min": 6.0
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
