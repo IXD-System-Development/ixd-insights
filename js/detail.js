@@ -15,11 +15,15 @@ const SiteDetail = (() => {
     _siteMeta = DataLayer.getSites().find(s => s.id === _siteId);
     if (!_siteMeta) { showError(`Site ${_siteId} not found.`); return; }
     await refresh();
-    _refreshTimer = setInterval(() => { if (!document.hidden) refresh(); }, CONFIG.DETAIL_REFRESH_MS);
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+    _refreshTimer = setInterval(() => { if (!document.hidden && !_holdRefresh) refresh(); }, CONFIG.DETAIL_REFRESH_MS);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && !_holdRefresh) refresh(); });
   }
 
+  // Set while the Carrier Board tab is open so the timer does not redraw the overview over it; any refresh() clears it.
+  let _holdRefresh = false;
+
   async function refresh() {
+    _holdRefresh = false;
     const result = await DataLayer.fetchSiteHealth(_siteId);
     if (result.error === 'rate_limited') return;
     if (!result.data) { showError(`No data for ${_siteId}.`); return; }
@@ -222,7 +226,7 @@ const SiteDetail = (() => {
       <a href="https://w.amazon.com/bin/view/IXD-SD/SITES/${_siteId}" target="_blank" class="filter-btn" style="text-decoration:none;">IXD Wiki ↗</a>
       <button class="filter-btn" onclick="SiteDetail.showChuteJamsTab()">Chute Jams</button>
       <button class="filter-btn" onclick="SiteDetail.showInboundTab()">Inbound Jams</button>
-      <button class="filter-btn" onclick="SiteDetail.showSorterTab()">🦅 MR.BOBB's Simurgh</button>
+      <button class="filter-btn" onclick="SiteDetail.showSorterTab()">🦅 MR.BOBB's Simurgh</button>${_siteId === 'RDU2' ? '<button class="filter-btn" onclick="SiteDetail.showCarrierBoard()">Carrier Board</button>' : ''}
       <button class="filter-btn" onclick="SiteDetail.showOutboundSouth()">Outbound Southside Jam</button><button class="filter-btn" onclick="SiteDetail.showOutboundNorth()">Outbound Northside Jam</button><button class="filter-btn" onclick="SiteDetail.showShoeSorter()">Shoe Sorter</button><button class="filter-btn" onclick="SiteDetail.showFrontOfBuilding()">Front of Building Jams</button>${_siteId === 'IAH3' ? '<button class="filter-btn" onclick="SiteDetail.showIah3LizardTab()" style="background:var(--yellow-bg);border-color:var(--yellow);color:var(--yellow);">&#128994; IAH3 Slack Chat</button>' : ''}
     </div>`;
 
@@ -1418,6 +1422,18 @@ const SiteDetail = (() => {
 
 
 
+  function showCarrierBoard() {
+    const container = document.getElementById('detail-content');
+    if (!container) return;
+    _holdRefresh = true;
+    const src = 'carriers/' + _siteId + '.html';
+    let html = '<div style="margin-bottom:12px;display:flex;gap:8px;align-items:center;"><button class="filter-btn" onclick="SiteDetail.refresh()">&#8592; Back to Overview</button>';
+    html += '<a href="' + src + '" target="_blank" class="filter-btn" style="text-decoration:none;">Open full page &#8599;</a>';
+    html += '<span style="font-size:11px;color:var(--text-secondary);">Read-only snapshot from the site PC carrier board, pushed every 5 min.</span></div>';
+    html += '<iframe src="' + src + '?t=' + Date.now() + '" title="' + _siteId + ' carrier board" style="width:100%;height:calc(100vh - 140px);min-height:600px;border:1px solid var(--border);border-radius:8px;background:#fff;"></iframe>';
+    container.innerHTML = html;
+  }
+
   function showIah3LizardTab() {
     const container = document.getElementById('detail-content');
     if (!container) return;
@@ -1496,5 +1512,5 @@ const SiteDetail = (() => {
     container.innerHTML = h;
   }
 
-  return { init, refresh, lax9Tab, showShiftReport, showSorterTab, showMetricsTab, showChuteJamsTab, showInboundTab, showOutboundSouth, showOutboundNorth, showFrontOfBuilding, showShoeSorter, showIah3LizardTab };
+  return { init, refresh, lax9Tab, showShiftReport, showSorterTab, showMetricsTab, showChuteJamsTab, showInboundTab, showOutboundSouth, showOutboundNorth, showFrontOfBuilding, showShoeSorter, showIah3LizardTab, showCarrierBoard };
 })();
