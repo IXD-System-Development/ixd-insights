@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2026-12-30 23:19:57 EST",
+  "timestamp": "2026-12-30 23:21:06 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2026-12-30 23:19",
+  "_pushed_at": "2026-12-30 23:21",
   "carrier_count": 2340,
   "sorter": {
     "running": true,
-    "speed": 2404,
+    "speed": 2405,
     "active_faults": [],
     "in_dtw": false
   },
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": false,
-      "carrier": null
+      "error": true,
+      "carrier": 188
     },
     {
       "index": 13,
@@ -182,7 +182,7 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 0
+      "faulted": 1
     },
     "ppu_connections": 6,
     "ppu_total": 6
@@ -401,9 +401,11 @@
     "6": 117,
     "11": 7,
     "8": 1,
-    "12": 5762
+    "12": 5763
   },
-  "wpt_fault_start": {},
+  "wpt_fault_start": {
+    "12": "2026-12-31T04:20:59.975522+00:00"
+  },
   "crb_fault_counts": {
     "1": 731,
     "2": 716,
@@ -418,18 +420,18 @@
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 31062232,
+    "sorted": 31062438,
     "recirculated": 56431,
     "recirc_pct": 0.18
   },
   "weekly": {
     "scan_defect_pct": 0.0,
     "recirc_pct": 0.18,
-    "oee_good_divert": 1425235,
+    "oee_good_divert": 1425302,
     "oee_failed_divert": 1504929,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1779873,
+    "oee_lane_full": 1779894,
     "oee_max_recirc": 24,
     "oee_no_read": 237231,
     "lane_full_pct": 62.1,
@@ -441,14 +443,14 @@
     "inducted": 1563880,
     "diverted": 1561824,
     "mhe_breakdown": {
-      "ItemScanned": 3711301,
-      "LaneFull": 1596459,
-      "CodeUsed": 974309,
-      "Ok": 972582,
-      "TrayspacingHorizontal": 254344,
-      "LaneBlocked": 96651,
-      "MaxRecirculation": 44108,
-      "LaneDisabled": 14611,
+      "ItemScanned": 3711002,
+      "LaneFull": 1596334,
+      "CodeUsed": 974299,
+      "Ok": 972577,
+      "TrayspacingHorizontal": 254332,
+      "LaneBlocked": 96642,
+      "MaxRecirculation": 44111,
+      "LaneDisabled": 14614,
       "ItemOnActivatedCarrier": 6679,
       "LaneJammed": 818,
       "NoActivation": 358,
@@ -459,10 +461,10 @@
       {
         "date": "2026-12-23",
         "ftd": 1,
-        "good": 7480,
-        "lane_full": 9620,
+        "good": 7269,
+        "lane_full": 9302,
         "no_read": 0,
-        "utd": 41
+        "utd": 40
       },
       {
         "date": "2026-12-24",
@@ -507,10 +509,10 @@
       {
         "date": "2026-12-30",
         "ftd": 72,
-        "good": 191269,
-        "lane_full": 336436,
+        "good": 191472,
+        "lane_full": 336622,
         "no_read": 1,
-        "utd": 1341
+        "utd": 1342
       }
     ],
     "top_ftd_chutes": [
@@ -778,11 +780,11 @@
     "plc_tracking_error_pct": 0.0,
     "plc_lane_full_pct": 37.79,
     "plc_max_recirc_pct": 0.0,
-    "plc_dpmo": 319516,
+    "plc_dpmo": 319510,
     "plc_scan_defect": 3.2,
     "sorter_oee": 79.9,
-    "plc_total_units": 4710079,
-    "plc_good_diverts": 1425235,
+    "plc_total_units": 4710167,
+    "plc_good_diverts": 1425302,
     "plc_total_defects": 1504947
   },
   "shift_report": {
@@ -956,5 +958,11 @@
       "delay_min": 6.9
     }
   ],
-  "priority_actions": []
+  "priority_actions": [
+    {
+      "text": "Pull MCB carriers at WPT [12]",
+      "severity": "CRITICAL",
+      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
+    }
+  ]
 }
