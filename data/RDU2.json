@@ -1,14 +1,14 @@
 {
   "connection_status": "online",
-  "timestamp": "2027-01-01 16:24:09 EST",
+  "timestamp": "2027-01-01 16:29:18 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2027-01-01 16:24",
+  "_pushed_at": "2027-01-01 16:29",
   "carrier_count": 2340,
   "sorter": {
-    "running": false,
-    "speed": 0,
+    "running": true,
+    "speed": 2416,
     "active_faults": [],
     "in_dtw": false
   },
@@ -47,27 +47,27 @@
   "ppu": [
     {
       "index": 1,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 2,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 3,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 4,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 5,
-      "state": "STOPPED"
+      "state": "RUNNING"
     },
     {
       "index": 6,
-      "state": "STOPPED"
+      "state": "RUNNING"
     }
   ],
   "wpt": [
@@ -133,8 +133,8 @@
     },
     {
       "index": 12,
-      "error": true,
-      "carrier": 1780
+      "error": false,
+      "carrier": null
     },
     {
       "index": 13,
@@ -157,19 +157,19 @@
     "units": [
       {
         "index": 1,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 2,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 3,
-        "connection_faulted": true
+        "connection_faulted": false
       },
       {
         "index": 4,
-        "connection_faulted": true
+        "connection_faulted": false
       }
     ]
   },
@@ -182,9 +182,9 @@
     },
     "wpt_crb": {
       "total": 16,
-      "faulted": 1
+      "faulted": 0
     },
-    "ppu_connections": 0,
+    "ppu_connections": 6,
     "ppu_total": 6
   },
   "lsm_zones": [
@@ -403,29 +403,22 @@
     "8": 1,
     "12": 5779
   },
-  "wpt_fault_start": {
-    "12": "2026-12-31T21:39:56.046440+00:00"
-  },
+  "wpt_fault_start": {},
   "crb_fault_counts": {
     "1": 740,
     "2": 725,
     "3": 725,
     "4": 733
   },
-  "crb_fault_start": {
-    "1": "2026-12-31T22:32:04.698913+00:00",
-    "2": "2026-12-31T22:32:04.698913+00:00",
-    "3": "2026-12-31T22:32:04.698913+00:00",
-    "4": "2026-12-31T22:32:04.698913+00:00"
-  },
+  "crb_fault_start": {},
   "strays": [],
   "chutes": {
-    "locked_out": 4,
-    "inhibited": 2,
+    "locked_out": 144,
+    "inhibited": 0,
     "jammed": 0
   },
   "lifetime": {
-    "sorted": 31193331,
+    "sorted": 31193335,
     "recirculated": 56511,
     "recirc_pct": 0.18
   },
@@ -444,17 +437,17 @@
     "downtime_pct": 0.36,
     "sorter_fpy_icw": 33.0,
     "_sorter_stats_fpy": 99.9,
-    "mhe_defect_icw": 8.3,
+    "mhe_defect_icw": 8.29,
     "inducted": 1866898,
     "diverted": 1864572,
     "mhe_breakdown": {
-      "ItemScanned": 3967861,
+      "ItemScanned": 3968521,
       "LaneFull": 1701580,
       "CodeUsed": 1048917,
       "Ok": 1047287,
-      "TrayspacingHorizontal": 255939,
-      "LaneBlocked": 94494,
-      "MaxRecirculation": 46419,
+      "TrayspacingHorizontal": 255953,
+      "LaneBlocked": 94885,
+      "MaxRecirculation": 46517,
       "LaneDisabled": 22836,
       "ItemOnActivatedCarrier": 7212,
       "LaneJammed": 789,
@@ -510,6 +503,14 @@
         "lane_full": 227107,
         "no_read": 0,
         "utd": 920
+      },
+      {
+        "date": "2027-01-01",
+        "ftd": 0,
+        "good": 0,
+        "lane_full": 0,
+        "no_read": 0,
+        "utd": 0
       }
     ],
     "top_ftd_chutes": [
@@ -517,71 +518,71 @@
         "name": "SWBypass",
         "icw_id": 196,
         "good": 0,
-        "ftd": 7710,
+        "ftd": 6810,
         "fail_pct": 100.0
       },
       {
         "name": "SWJP-",
         "icw_id": 1,
         "good": 0,
-        "ftd": 6824,
+        "ftd": 6578,
         "fail_pct": 100.0
       },
       {
         "name": "NWBypass",
         "icw_id": 368,
-        "good": 894,
-        "ftd": 6734,
-        "fail_pct": 88.3
+        "good": 648,
+        "ftd": 6046,
+        "fail_pct": 90.3
       },
       {
         "name": "SWJP+",
         "icw_id": 194,
-        "good": 26,
-        "ftd": 5590,
-        "fail_pct": 99.5
+        "good": 24,
+        "ftd": 5450,
+        "fail_pct": 99.6
       },
       {
         "name": "RP3-",
         "icw_id": 309,
         "good": 0,
-        "ftd": 2700,
+        "ftd": 2554,
         "fail_pct": 100.0
       },
       {
         "name": "RP3+",
         "icw_id": 258,
         "good": 0,
-        "ftd": 2658,
+        "ftd": 2508,
         "fail_pct": 100.0
       },
       {
         "name": "RPND 9/10-",
         "icw_id": 74,
         "good": 52,
-        "ftd": 2454,
-        "fail_pct": 97.9
+        "ftd": 2234,
+        "fail_pct": 97.7
       },
       {
         "name": "RPND 9/10+",
         "icw_id": 113,
         "good": 58,
-        "ftd": 2436,
-        "fail_pct": 97.7
+        "ftd": 2178,
+        "fail_pct": 97.4
+      },
+      {
+        "name": "NWJP+",
+        "icw_id": 200,
+        "good": 94,
+        "ftd": 1880,
+        "fail_pct": 95.2
       },
       {
         "name": "US20_03-",
         "icw_id": 354,
         "good": 24,
-        "ftd": 2040,
-        "fail_pct": 98.8
-      },
-      {
-        "name": "RPND 11/12+",
-        "icw_id": 267,
-        "good": 66,
-        "ftd": 1972,
-        "fail_pct": 96.8
+        "ftd": 1828,
+        "fail_pct": 98.7
       }
     ],
     "faulted_carriers": [
@@ -628,7 +629,20 @@
     "cp01": [],
     "cp02": []
   },
-  "active_outbound_south": [],
+  "active_outbound_south": [
+    {
+      "name": "CP53 EACH TO SORT BB53112",
+      "duration_min": 3.7
+    },
+    {
+      "name": "CP53 EACH TO SORT BRB53108",
+      "duration_min": 3.7
+    },
+    {
+      "name": "CP53 EACH TO SORT BB53104",
+      "duration_min": 3.7
+    }
+  ],
   "active_outbound_north": [],
   "shoe_sorter": {
     "profibus_nodes": [
@@ -683,11 +697,6 @@
     "icw_stats": {}
   },
   "dtw_overshoots": [
-    {
-      "dtw_ended": "2026-12-27T02:30:23.933498-05:00",
-      "sorter_started": "2026-12-27T02:38:33.920646-05:00",
-      "delay_min": 8.2
-    },
     {
       "dtw_ended": "2026-12-27T07:00:28.522935-05:00",
       "sorter_started": "2026-12-27T07:05:05.499012-05:00",
@@ -782,13 +791,12 @@
       "dtw_ended": "2026-12-31T14:30:51.846560-05:00",
       "sorter_started": "2026-12-31T14:41:10.531034-05:00",
       "delay_min": 10.3
+    },
+    {
+      "dtw_ended": "2027-01-01T14:30:44.021593-05:00",
+      "sorter_started": "2027-01-01T16:29:18.729629-05:00",
+      "delay_min": 118.6
     }
   ],
-  "priority_actions": [
-    {
-      "text": "Pull MCB carriers at WPT [12]",
-      "severity": "CRITICAL",
-      "component": "Jog to service in TEST mode. Inspect IR window, brushes, belt tension."
-    }
-  ]
+  "priority_actions": []
 }
