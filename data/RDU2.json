@@ -1,10 +1,10 @@
 {
   "connection_status": "online",
-  "timestamp": "2027-01-01 22:31:11 EST",
+  "timestamp": "2027-01-01 22:36:21 EST",
   "site": "RDU2",
   "oem": "INTL",
   "supported": true,
-  "_pushed_at": "2027-01-01 22:31",
+  "_pushed_at": "2027-01-01 22:36",
   "carrier_count": 2340,
   "sorter": {
     "running": false,
@@ -47,27 +47,27 @@
   "ppu": [
     {
       "index": 1,
-      "state": "RUNNING"
+      "state": "STOPPED"
     },
     {
       "index": 2,
-      "state": "RUNNING"
+      "state": "ERROR"
     },
     {
       "index": 3,
-      "state": "RUNNING"
+      "state": "STOPPED"
     },
     {
       "index": 4,
-      "state": "RUNNING"
+      "state": "WARNING"
     },
     {
       "index": 5,
-      "state": "RUNNING"
+      "state": "ERROR"
     },
     {
       "index": 6,
-      "state": "RUNNING"
+      "state": "ERROR"
     }
   ],
   "wpt": [
@@ -184,7 +184,7 @@
       "total": 16,
       "faulted": 0
     },
-    "ppu_connections": 6,
+    "ppu_connections": 0,
     "ppu_total": 6
   },
   "lsm_zones": [
@@ -434,7 +434,7 @@
     "oee_failed_divert": 1505335,
     "oee_gap_error": 10,
     "oee_tracking_error": 8,
-    "oee_lane_full": 1793262,
+    "oee_lane_full": 1793265,
     "oee_max_recirc": 24,
     "oee_no_read": 238510,
     "lane_full_pct": 62.2,
@@ -443,8 +443,8 @@
     "sorter_fpy_icw": 32.6,
     "_sorter_stats_fpy": 99.9,
     "mhe_defect_icw": 8.41,
-    "inducted": 1935324,
-    "diverted": 1932920,
+    "inducted": 1936656,
+    "diverted": 1934248,
     "mhe_breakdown": {
       "ItemScanned": 4136146,
       "LaneFull": 1784787,
@@ -452,7 +452,7 @@
       "Ok": 1082646,
       "TrayspacingHorizontal": 271582,
       "LaneBlocked": 100764,
-      "MaxRecirculation": 49720,
+      "MaxRecirculation": 49726,
       "LaneDisabled": 24134,
       "ItemOnActivatedCarrier": 7454,
       "LaneJammed": 789,
@@ -523,36 +523,43 @@
         "name": "SWBypass",
         "icw_id": 196,
         "good": 3282,
-        "ftd": 20922,
-        "fail_pct": 86.4
+        "ftd": 21266,
+        "fail_pct": 86.6
       },
       {
         "name": "NWBypass",
         "icw_id": 368,
-        "good": 5334,
-        "ftd": 20390,
-        "fail_pct": 79.3
+        "good": 5570,
+        "ftd": 20850,
+        "fail_pct": 78.9
       },
       {
         "name": "US20_03-",
         "icw_id": 354,
         "good": 268,
-        "ftd": 13068,
+        "ftd": 13224,
         "fail_pct": 98.0
       },
       {
         "name": "RPND 1/2+",
         "icw_id": 283,
         "good": 28,
-        "ftd": 11700,
+        "ftd": 11876,
         "fail_pct": 99.8
       },
       {
         "name": "SWJP-",
         "icw_id": 1,
-        "good": 1446,
-        "ftd": 7154,
-        "fail_pct": 83.2
+        "good": 1534,
+        "ftd": 7174,
+        "fail_pct": 82.4
+      },
+      {
+        "name": "Mansort A/B+",
+        "icw_id": 257,
+        "good": 334,
+        "ftd": 6490,
+        "fail_pct": 95.1
       },
       {
         "name": "RPND 1/2-",
@@ -562,32 +569,25 @@
         "fail_pct": 91.5
       },
       {
-        "name": "Mansort A/B+",
-        "icw_id": 257,
-        "good": 334,
-        "ftd": 6316,
-        "fail_pct": 95.0
-      },
-      {
         "name": "RPND 9/10+",
         "icw_id": 113,
         "good": 38,
-        "ftd": 6306,
+        "ftd": 6486,
         "fail_pct": 99.4
       },
       {
         "name": "RPND 9/10-",
         "icw_id": 74,
         "good": 42,
-        "ftd": 6234,
-        "fail_pct": 99.3
+        "ftd": 6424,
+        "fail_pct": 99.4
       },
       {
-        "name": "SWJP+",
-        "icw_id": 194,
-        "good": 1230,
-        "ftd": 6080,
-        "fail_pct": 83.2
+        "name": "Mansort C/D-",
+        "icw_id": 50,
+        "good": 112,
+        "ftd": 6202,
+        "fail_pct": 98.2
       }
     ],
     "faulted_carriers": [],
@@ -605,7 +605,7 @@
     "plc_dpmo": 315094,
     "plc_scan_defect": 3.2,
     "sorter_oee": 66.4,
-    "plc_total_units": 4777466,
+    "plc_total_units": 4777469,
     "plc_good_diverts": 1478827,
     "plc_total_defects": 1505353
   },
@@ -627,15 +627,15 @@
   "active_outbound_south": [
     {
       "name": "CP53 EACH TO SORT BB53112",
-      "duration_min": 3.7
+      "duration_min": 0.3
     },
     {
       "name": "CP53 EACH TO SORT BRB53108",
-      "duration_min": 3.7
+      "duration_min": 0.3
     },
     {
       "name": "CP53 EACH TO SORT BB53104",
-      "duration_min": 3.7
+      "duration_min": 0.3
     }
   ],
   "active_outbound_north": [],
