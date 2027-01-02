@@ -1,12 +1,12 @@
 {
  "site": "RDU2",
- "built": "2027-01-02 09:28:07",
- "plc_msg": "PLC 10.8.188.183 09:28:04 RUNNING",
- "icw_msg": "ICW 10.8.188.25: data to 09:29 (this PC time)",
+ "built": "2027-01-02 09:38:10",
+ "plc_msg": "PLC 10.8.188.183 09:38:06 RUNNING",
+ "icw_msg": "ICW 10.8.188.25: data to 09:38 (this PC time)",
  "header": {
-  "available": 2263,
+  "available": 2264,
   "carts": 2340,
-  "faulted": 3,
+  "faulted": 2,
   "disabled": 74,
   "running": true
  },
@@ -876,8 +876,8 @@
    "carrier": 7,
    "enabled_at": "01-02 07:01",
    "by": "maint",
-   "fires": 23,
-   "fails": 10,
+   "fires": 25,
+   "fails": 11,
    "faults": 8,
    "verdict": "FAILING",
    "flags": "no flag"
@@ -886,41 +886,41 @@
    "carrier": 469,
    "enabled_at": "01-01 19:09",
    "by": "sirimave",
-   "fires": 50,
+   "fires": 51,
    "fails": 0,
    "faults": 0,
    "verdict": "OK so far",
-   "flags": "no flag"
+   "flags": ""
   },
   {
    "carrier": 1761,
    "enabled_at": "01-01 23:38",
    "by": "sirimave",
-   "fires": 51,
+   "fires": 52,
    "fails": 0,
    "faults": 0,
    "verdict": "OK so far",
-   "flags": "no flag"
+   "flags": ""
   },
   {
    "carrier": 1762,
    "enabled_at": "01-01 23:38",
    "by": "sirimave",
-   "fires": 34,
+   "fires": 36,
    "fails": 0,
    "faults": 0,
    "verdict": "OK so far",
-   "flags": "no flag"
+   "flags": ""
   },
   {
    "carrier": 1700,
    "enabled_at": "01-02 04:28",
    "by": "sirimave",
-   "fires": 5,
+   "fires": 7,
    "fails": 0,
    "faults": 0,
    "verdict": "OK so far",
-   "flags": "no flag"
+   "flags": ""
   }
  ],
  "errors": {},
@@ -983,8 +983,21 @@
    "kind": "LOOPING (released back into the loop)"
   },
   {
+   "carrier": 2011,
+   "held_min": null,
+   "why": "faulted with a package on 1x in the last hour, last 09:28",
+   "occupied": true,
+   "faults24h": {
+    "belt": 0,
+    "comm": 0,
+    "curlim": 0,
+    "bad": false
+   },
+   "kind": "LOOPING (released back into the loop)"
+  },
+  {
    "carrier": 680,
-   "held_min": 3239,
+   "held_min": 3249,
    "why": "CommunErr",
    "occupied": false,
    "faults24h": {
@@ -997,7 +1010,7 @@
   },
   {
    "carrier": 249,
-   "held_min": 543,
+   "held_min": 553,
    "why": "CommunErr",
    "occupied": false,
    "faults24h": {
@@ -1007,60 +1020,49 @@
     "bad": false
    },
    "kind": "held (disabled + occupied)"
-  },
-  {
-   "carrier": 2011,
-   "held_min": 1,
-   "why": "CommunErr",
-   "occupied": false,
-   "faults24h": {
-    "belt": 0,
-    "comm": 0,
-    "curlim": 0,
-    "bad": false
-   },
-   "kind": "held (disabled + occupied)"
-  },
-  {
-   "carrier": 2012,
-   "held_min": 1,
-   "why": "no flag",
-   "occupied": false,
-   "faults24h": {
-    "belt": 0,
-    "comm": 0,
-    "curlim": 0,
-    "bad": false
-   },
-   "kind": "held (disabled + occupied)"
   }
  ],
  "stuck": [
   {
    "carrier": 1944,
-   "fires": 17,
+   "fires": 21,
    "first": "07:16",
-   "last": "09:28",
+   "last": "09:37",
    "last_chute": "NWJP-",
-   "mins_on": 409,
+   "mins_on": 418,
    "on_since": "02:40",
-   "stayed_on_total": 44,
-   "recirc_total": 116,
-   "max_recirc": 29,
+   "stayed_on_total": 47,
+   "recirc_total": 118,
+   "max_recirc": 30,
    "lanes_tried": 8,
    "faulted": false,
    "occupied_now": true
   },
   {
    "carrier": 7,
-   "fires": 6,
+   "fires": 8,
    "first": "09:04",
-   "last": "09:23",
-   "last_chute": "RP4+",
-   "mins_on": 33,
+   "last": "09:34",
+   "last_chute": "FL105+",
+   "mins_on": 42,
    "on_since": "08:56",
+   "stayed_on_total": 4,
+   "recirc_total": 10,
+   "max_recirc": 0,
+   "lanes_tried": 4,
+   "faulted": false,
+   "occupied_now": true
+  },
+  {
+   "carrier": 429,
+   "fires": 5,
+   "first": "09:23",
+   "last": "09:36",
+   "last_chute": "SWBypass",
+   "mins_on": 16,
+   "on_since": "09:22",
    "stayed_on_total": 3,
-   "recirc_total": 8,
+   "recirc_total": 1,
    "max_recirc": 0,
    "lanes_tried": 3,
    "faulted": false,
@@ -1084,7 +1086,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 2735
+   "dao_min": 2745
   },
   {
    "carrier": 162,
@@ -1102,7 +1104,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 195,
@@ -1138,7 +1140,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 249,
@@ -1156,7 +1158,7 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": false,
-   "dao_min": 543
+   "dao_min": 553
   },
   {
    "carrier": 285,
@@ -1228,7 +1230,7 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 417,
@@ -1264,7 +1266,7 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 536,
@@ -1318,7 +1320,7 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": false,
-   "dao_min": 3239
+   "dao_min": 3249
   },
   {
    "carrier": 684,
@@ -1444,7 +1446,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 798,
@@ -1498,7 +1500,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 6
+   "dao_min": 7
   },
   {
    "carrier": 828,
@@ -1511,7 +1513,7 @@
    "faults24h": null,
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 829,
@@ -1547,7 +1549,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 937,
@@ -1619,7 +1621,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 2881
+   "dao_min": 2891
   },
   {
    "carrier": 1329,
@@ -1637,7 +1639,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 102
+   "dao_min": 112
   },
   {
    "carrier": 1330,
@@ -1655,7 +1657,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 1439,
@@ -1727,7 +1729,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 1848,
@@ -1758,43 +1760,7 @@
    "faults24h": null,
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 3500
-  },
-  {
-   "carrier": 2011,
-   "by": "PLC (fault, auto)",
-   "occupied": false,
-   "disabled_since": "> 7 days / unknown",
-   "disabled_min": null,
-   "last_fault": "Communication Fault 01-02 09:28",
-   "why": "CommunErr",
-   "faults24h": {
-    "belt": 0,
-    "comm": 0,
-    "curlim": 0,
-    "bad": false
-   },
-   "action": "Comm fault: clean MCB IR window, check MCB / cable",
-   "sps_toggle": false,
-   "dao_min": 1
-  },
-  {
-   "carrier": 2012,
-   "by": "PLC (fault, auto)",
-   "occupied": false,
-   "disabled_since": "> 7 days / unknown",
-   "disabled_min": null,
-   "last_fault": "-",
-   "why": "no flag",
-   "faults24h": {
-    "belt": 0,
-    "comm": 0,
-    "curlim": 0,
-    "bad": false
-   },
-   "action": "",
-   "sps_toggle": false,
-   "dao_min": 1
+   "dao_min": 3510
   },
   {
    "carrier": 2029,
@@ -1866,7 +1832,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 819
+   "dao_min": 829
   },
   {
    "carrier": 2146,
@@ -1884,7 +1850,7 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 2244,
@@ -1902,14 +1868,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3370
+   "dao_min": 3380
   },
   {
    "carrier": 1708,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-26 13:16",
-   "disabled_min": 9851,
+   "disabled_min": 9862,
    "last_fault": "Motor not running 12-26 13:11",
    "why": "host-disabled",
    "faults24h": {
@@ -1920,14 +1886,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 271,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-26 13:24",
-   "disabled_min": 9843,
+   "disabled_min": 9853,
    "last_fault": "Motor not running 12-26 13:22",
    "why": "host-disabled, CommunErr, belt not running",
    "faults24h": {
@@ -1938,14 +1904,14 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 2713
+   "dao_min": 2723
   },
   {
    "carrier": 535,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-27 16:37",
-   "disabled_min": 8210,
+   "disabled_min": 8220,
    "last_fault": "Programming mode 12-26 20:21",
    "why": "host-disabled",
    "faults24h": {
@@ -1956,14 +1922,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 1228,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-27 16:39",
-   "disabled_min": 8208,
+   "disabled_min": 8218,
    "last_fault": "-",
    "why": "host-disabled, CommunErr",
    "faults24h": {
@@ -1981,7 +1947,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-28 06:24",
-   "disabled_min": 7383,
+   "disabled_min": 7393,
    "last_fault": "Motor not running 12-28 05:19",
    "why": "host-disabled",
    "faults24h": {
@@ -1999,7 +1965,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-28 12:22",
-   "disabled_min": 7025,
+   "disabled_min": 7035,
    "last_fault": "Motor not running 12-28 12:13",
    "why": "host-disabled",
    "faults24h": {
@@ -2010,14 +1976,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 992,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-28 17:06",
-   "disabled_min": 6741,
+   "disabled_min": 6751,
    "last_fault": "Communication Fault 12-28 10:10",
    "why": "host-disabled, ProgDisabled, CommunErr",
    "faults24h": {
@@ -2035,7 +2001,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-28 21:23",
-   "disabled_min": 6484,
+   "disabled_min": 6494,
    "last_fault": "Motor not running 12-28 21:19",
    "why": "host-disabled",
    "faults24h": {
@@ -2053,7 +2019,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-29 05:48",
-   "disabled_min": 5979,
+   "disabled_min": 5989,
    "last_fault": "Motor not running 12-29 05:23",
    "why": "host-disabled",
    "faults24h": {
@@ -2071,7 +2037,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-29 07:54",
-   "disabled_min": 5853,
+   "disabled_min": 5863,
    "last_fault": "Communication Fault 12-28 13:06",
    "why": "host-disabled, ProgDisabled, CommunErr",
    "faults24h": {
@@ -2089,7 +2055,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-29 16:26",
-   "disabled_min": 5341,
+   "disabled_min": 5351,
    "last_fault": "Motor not running 12-29 16:22",
    "why": "host-disabled",
    "faults24h": {
@@ -2107,7 +2073,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 05:41",
-   "disabled_min": 4546,
+   "disabled_min": 4556,
    "last_fault": "Communication Fault 12-29 19:46",
    "why": "host-disabled, CommunErr",
    "faults24h": {
@@ -2125,7 +2091,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 07:13",
-   "disabled_min": 4454,
+   "disabled_min": 4464,
    "last_fault": "-",
    "why": "host-disabled, NeedsUpdate",
    "faults24h": {
@@ -2143,7 +2109,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 10:22",
-   "disabled_min": 4265,
+   "disabled_min": 4275,
    "last_fault": "Communication Fault 12-30 08:04",
    "why": "host-disabled, ProgDisabled, CommunErr",
    "faults24h": {
@@ -2161,7 +2127,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 16:37",
-   "disabled_min": 3890,
+   "disabled_min": 3900,
    "last_fault": "Motor not running 12-30 16:34",
    "why": "host-disabled, CommunErr, belt not running",
    "faults24h": {
@@ -2172,14 +2138,14 @@
    },
    "action": "Comm fault: clean MCB IR window, check MCB / cable",
    "sps_toggle": true,
-   "dao_min": 2668
+   "dao_min": 2678
   },
   {
    "carrier": 111,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:29",
-   "disabled_min": 3658,
+   "disabled_min": 3669,
    "last_fault": "Programming mode 12-26 20:19",
    "why": "host-disabled",
    "faults24h": {
@@ -2197,7 +2163,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:29",
-   "disabled_min": 3658,
+   "disabled_min": 3668,
    "last_fault": "Programming mode 12-26 20:19",
    "why": "host-disabled",
    "faults24h": {
@@ -2215,7 +2181,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:29",
-   "disabled_min": 3658,
+   "disabled_min": 3668,
    "last_fault": "Programming mode 12-26 20:20",
    "why": "host-disabled",
    "faults24h": {
@@ -2233,7 +2199,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:29",
-   "disabled_min": 3658,
+   "disabled_min": 3668,
    "last_fault": "Programming mode 12-26 20:20",
    "why": "host-disabled",
    "faults24h": {
@@ -2251,7 +2217,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:30",
-   "disabled_min": 3657,
+   "disabled_min": 3667,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2269,7 +2235,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:31",
-   "disabled_min": 3656,
+   "disabled_min": 3666,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2287,7 +2253,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:33",
-   "disabled_min": 3654,
+   "disabled_min": 3664,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2298,14 +2264,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 296
+   "dao_min": 306
   },
   {
    "carrier": 1184,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:34",
-   "disabled_min": 3653,
+   "disabled_min": 3663,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2323,7 +2289,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:34",
-   "disabled_min": 3653,
+   "disabled_min": 3663,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2334,14 +2300,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 1216,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:34",
-   "disabled_min": 3653,
+   "disabled_min": 3663,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2359,7 +2325,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:34",
-   "disabled_min": 3653,
+   "disabled_min": 3663,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2370,14 +2336,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 36
+   "dao_min": 46
   },
   {
    "carrier": 1676,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:36",
-   "disabled_min": 3652,
+   "disabled_min": 3662,
    "last_fault": "Programming mode 12-30 02:34",
    "why": "host-disabled",
    "faults24h": {
@@ -2388,14 +2354,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 3500
+   "dao_min": 3510
   },
   {
    "carrier": 2002,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:37",
-   "disabled_min": 3650,
+   "disabled_min": 3660,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2406,14 +2372,14 @@
    },
    "action": "Disabled by ops: re-enable when repaired",
    "sps_toggle": true,
-   "dao_min": 777
+   "dao_min": 788
   },
   {
    "carrier": 2132,
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-30 20:37",
-   "disabled_min": 3650,
+   "disabled_min": 3660,
    "last_fault": "-",
    "why": "host-disabled",
    "faults24h": {
@@ -2431,7 +2397,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-31 14:00",
-   "disabled_min": 2608,
+   "disabled_min": 2618,
    "last_fault": "Communication Fault 12-31 13:51",
    "why": "host-disabled, CommunErr",
    "faults24h": {
@@ -2449,7 +2415,7 @@
    "by": "ICW / ops (host-disabled)",
    "occupied": false,
    "disabled_since": "12-31 14:00",
-   "disabled_min": 2607,
+   "disabled_min": 2617,
    "last_fault": "Communication Fault 12-31 02:56",
    "why": "host-disabled, ProgDisabled, CommunErr",
    "faults24h": {
@@ -2460,7 +2426,7 @@
    },
    "action": "Download &amp; Verify in ICW CCT (new/reset MCB?), then re-enable",
    "sps_toggle": true,
-   "dao_min": 3273
+   "dao_min": 3283
   }
  ]
 }
